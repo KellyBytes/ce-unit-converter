@@ -1,0 +1,139 @@
+@import url(https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  color: #1b203e;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  min-width: 380px;
+  /* height: 100vh; */
+  background-color: #f5f7fb;
+}
+
+.converter {
+  width: 90vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 1rem;
+  padding: 1rem;
+}
+
+h2 {
+  margin: 1.5rem auto;
+  font-size: 3rem;
+  font-weight: 800;
+  color: #1b203e;
+  text-shadow: 0 0.2rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+label {
+  display: block;
+  color: #1b203e;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.category {
+  width: 90%;
+  margin: 1rem;
+}
+
+.category select {
+  width: 100%;
+  height: 3.5rem;
+  padding: 0.5rem 0.5rem;
+  font-size: 1.4rem;
+  border: 1px solid #e6e7f0;
+  border-radius: 0.5rem;
+}
+
+.category select:focus {
+  outline: none;
+}
+
+.from,
+.to {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  margin: 1rem;
+}
+
+.unit {
+  width: 55%;
+}
+
+.unit select {
+  width: 100%;
+  height: 3.5rem;
+  padding: 0.5rem 0.5rem;
+  font-size: 1.4rem;
+  border: 1px solid #e6e7f0;
+  border-radius: 0.5rem;
+}
+
+.unit select:focus {
+  outline: none;
+}
+
+.value {
+  width: 40%;
+}
+
+.value input {
+  width: 100%;
+  height: 3.5rem;
+  padding: 0.5rem 0.5rem;
+  color: #59607b;
+  /* color: #b84d6c; */
+  font-size: 1.4rem;
+  border: 1px solid #e6e7f0;
+  border-radius: 0.5rem;
+}
+
+.value input:focus {
+  outline: none;
+}
+
+input.result {
+  color: #b84d6c;
+}
+
+.btn {
+  width: 90%;
+  margin: 2rem auto;
+}
+
+button {
+  width: 100%;
+  background-color: #4c64d9;
+  color: #eee;
+  font-size: 1.4rem;
+  padding: 1rem 0;
+  border: none;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+
+button:hover {
+  /* transform: scale(0.98); */
+  transform: translateY(2px);
+  opacity: 0.9;
+}
+
+button:focus {
+  outline: none;
+}

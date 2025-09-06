@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="converter">
+        <h2>Unit Converter</h2>
+
+        <div class="category">
+          <label>Category:</label>
+          <select id="category">
+            <option value="length">Length - Distance</option>
+            <option value="weight">Weight - Mass</option>
+            <option value="temperature">Temperature</option>
+            <option value="velocity">Velocity - Speed</option>
+            <option value="area">Area</option>
+            <option value="volume">Volume - Capacity</option>
+            <!-- <option value="currency">Currency</option> -->
+          </select>
+        </div>
+
+        <div class="from">
+          <div class="unit">
+            <label>From Unit:</label>
+            <select id="fromUnit"></select>
+          </div>
+          <div class="value">
+            <label>Value:</label>
+            <input type="text" id="inputValue" />
+          </div>
+        </div>
+
+        <div class="to">
+          <div class="unit">
+            <label>To Unit:</label>
+            <select id="toUnit"></select>
+          </div>
+          <div class="value">
+            <label>Converted Value:</label>
+            <input type="text" id="outputValue" class="result" readonly />
+          </div>
+        </div>
+
+        <div class="btn">
+          <button id="convertBtn">Convert</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="converter.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
